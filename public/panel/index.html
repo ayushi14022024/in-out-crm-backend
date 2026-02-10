@@ -1,0 +1,175 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <title>Job Flow Admin</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="assets/img/logo.png">
+  
+  <link href="//cdn.syncfusion.com/ej2/material.css" rel="stylesheet">
+
+  <style>:root{--blue:#007bff;--indigo:#6610f2;--purple:#6f42c1;--pink:#e83e8c;--red:#dc3545;--orange:#fd7e14;--yellow:#ffc107;--green:#28a745;--teal:#20c997;--cyan:#17a2b8;--white:#fff;--gray:#6c757d;--gray-dark:#343a40;--primary:#007bff;--secondary:#6c757d;--success:#28a745;--info:#17a2b8;--warning:#ffc107;--danger:#dc3545;--light:#f8f9fa;--dark:#343a40;--breakpoint-xs:0;--breakpoint-sm:576px;--breakpoint-md:768px;--breakpoint-lg:992px;--breakpoint-xl:1200px;--font-family-sans-serif:-apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";--font-family-monospace:SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace}*,::after,::before{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}body{margin:0;font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-size:1rem;font-weight:400;line-height:1.5;color:#212529;text-align:left;background-color:#fff}@-webkit-keyframes progress-bar-stripes{from{background-position:1rem 0}to{background-position:0 0}}@-webkit-keyframes spinner-border{to{transform:rotate(360deg)}}@-webkit-keyframes spinner-grow{0%{transform:scale(0)}50%{opacity:1}}@media print{*,::after,::before{text-shadow:none !important;box-shadow:none !important}@page{size:a3}body{min-width:992px !important}}@-webkit-keyframes fa-spin{0%{transform:rotate(0)}to{transform:rotate(1turn)}}</style><link rel="stylesheet" href="assets/css/app.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/css/app.min.css"></noscript>
+	<style>@font-face{font-family:"Mukta";font-style:normal;font-weight:400;src:url(../fonts/mukta-v7-latin-regular.eot);src:local("Mukta Regular"), local("Mukta-Regular"),
+    url("../fonts/mukta-v7-latin-regulard41d.eot?#iefix")
+      format("embedded-opentype"),
+    url(../fonts/mukta-v7-latin-regular.woff2) format("woff2"),
+    url(../fonts/mukta-v7-latin-regular.woff) format("woff"),
+    url(../fonts/mukta-v7-latin-regular.ttf) format("truetype"),
+    url("../fonts/mukta-v7-latin-regular.svg#Mukta") format("svg")}@font-face{font-family:"Mukta";font-style:normal;font-weight:500;src:url(../fonts/mukta-v7-latin-500.eot);src:local("Mukta Medium"), local("Mukta-Medium"),
+    url("../fonts/mukta-v7-latin-500d41d.eot?#iefix")
+      format("embedded-opentype"),
+    url(../fonts/mukta-v7-latin-500.woff2) format("woff2"),
+    url(../fonts/mukta-v7-latin-500.woff) format("woff"),
+    url(../fonts/mukta-v7-latin-500.ttf) format("truetype"),
+    url("../fonts/mukta-v7-latin-500.svg#Mukta") format("svg")}@font-face{font-family:"Mukta";font-style:normal;font-weight:600;src:url(../fonts/mukta-v7-latin-600.eot);src:local("Mukta SemiBold"), local("Mukta-SemiBold"),
+    url("../fonts/mukta-v7-latin-600d41d.eot?#iefix")
+      format("embedded-opentype"),
+    url(../fonts/mukta-v7-latin-600.woff2) format("woff2"),
+    url(../fonts/mukta-v7-latin-600.woff) format("woff"),
+    url(../fonts/mukta-v7-latin-600.ttf) format("truetype"),
+    url("../fonts/mukta-v7-latin-600.svg#Mukta") format("svg")}@font-face{font-family:"Mukta";font-style:normal;font-weight:700;src:url(../fonts/mukta-v7-latin-700.eot);src:local("Mukta Bold"), local("Mukta-Bold"),
+    url("../fonts/mukta-v7-latin-700d41d.eot?#iefix")
+      format("embedded-opentype"),
+    url(../fonts/mukta-v7-latin-700.woff2) format("woff2"),
+    url(../fonts/mukta-v7-latin-700.woff) format("woff"),
+    url(../fonts/mukta-v7-latin-700.ttf) format("truetype"),
+    url("../fonts/mukta-v7-latin-700.svg#Mukta") format("svg")}@font-face{font-family:"Mukta";font-style:normal;font-weight:800;src:url(../fonts/mukta-v7-latin-800.eot);src:local("Mukta ExtraBold"), local("Mukta-ExtraBold"),
+    url("../fonts/mukta-v7-latin-800d41d.eot?#iefix")
+      format("embedded-opentype"),
+    url(../fonts/mukta-v7-latin-800.woff2) format("woff2"),
+    url(../fonts/mukta-v7-latin-800.woff) format("woff"),
+    url(../fonts/mukta-v7-latin-800.ttf) format("truetype"),
+    url("../fonts/mukta-v7-latin-800.svg#Mukta") format("svg")}:root{--primary:color(primary);--secondary:color(fontdark);--success:color(success);--info:color(info);--warning:color(warning);--danger:color(danger);--light:color(light);--dark:color(dark)}body{background-color:rgba(241, 241, 241, 0.4);font-size:14px;font-weight:400;font-family:"Mukta";color:#474c51}@media (max-width: 1024px){@-webkit-keyframes fadeinbackdrop{to{opacity:0.6}}}@-webkit-keyframes pulsate{0%{-webkit-transform:scale(0.1, 0.1);opacity:0}50%{opacity:1}100%{-webkit-transform:scale(1.2, 1.2);opacity:0}}</style><link rel="stylesheet" href="assets/css/style.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/css/style.css"></noscript>
+	<link rel="stylesheet" href="assets/css/components.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/css/components.css"></noscript>
+	<link rel="stylesheet" href="assets/fonts/stylesheet.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/fonts/stylesheet.css"></noscript>
+	<style>:root{font-family:'Lab Grotesque' !important}body{overflow-x:hidden;background-color:rgb(255 255 255);font-family:'Lab Grotesque' !important}@media (min-width:1300px) and (max-width:1399px) {}@media (min-width:1400px) and (max-width:1500px) {}</style><link rel="stylesheet" href="assets/css/custom.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/css/custom.css"></noscript>
+	<link rel="stylesheet" href="assets/bundles/bootstrap-social/bootstrap-social.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/bundles/bootstrap-social/bootstrap-social.css"></noscript>
+	<style>@-webkit-keyframes dtb-spinner{100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}</style><link rel="stylesheet" href="assets/bundles/datatables/datatables.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/bundles/datatables/datatables.min.css"></noscript>
+	<link rel="stylesheet" href="assets/bundles/datatables/DataTables-1.10.16/css/dataTables.bootstrap4.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/bundles/datatables/DataTables-1.10.16/css/dataTables.bootstrap4.min.css"></noscript>	
+	<link rel="stylesheet" href="assets/bundles/flag-icon-css/css/flag-icon.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/bundles/flag-icon-css/css/flag-icon.min.css"></noscript>
+	<link rel="stylesheet" href="assets/bundles/fullcalendar/fullcalendar.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/bundles/fullcalendar/fullcalendar.min.css"></noscript>	
+    <!-- <link rel="stylesheet" href="assets/pluginadd/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/pluginadd/owl.theme.default.min.css"> -->
+	<link rel="stylesheet" type="text/css" href="assets/pluginadd/lightpick.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/pluginadd/lightpick.css"></noscript> 
+	<link href="https://cdn.syncfusion.com/ej2/material.css" rel="stylesheet">
+	<!-- <link rel="stylesheet" href="assets/bootstrapmin.css"> -->
+	<!-- <link rel="stylesheet" href="assets/login_custom.css">
+	<link rel="stylesheet" href="assets/login_style.css"> -->
+	
+	
+<link rel="stylesheet" href="styles.6a6f31716af4c520.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.6a6f31716af4c520.css"></noscript></head>
+<body class="light purple-sidebar theme-white" id="body">
+  <app-root></app-root>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBFRL2Z2GrRGqpuObQLRA8DHgrz5gxGBgE&amp;libraries=places&amp;language=en"></script>
+<script src="runtime.ae7f2143bf80ff43.js" type="module"></script><script src="polyfills.7568a35813638ff7.js" type="module"></script><script src="main.a31a2d417be6a945.js" type="module"></script>
+	
+
+<script src="assets/js/app.min.js"></script>
+<!-- <script src="assets/bundles/echart/echarts.js"></script>
+<script src="assets/bundles/chartjs/chart.min.js"></script>
+<script src="assets/bundles/apexcharts/apexcharts.min.js"></script> -->
+<script src="assets/bundles/datatables/datatables.min.js"></script>
+<script src="assets/bundles/datatables/DataTables-1.10.16/js/dataTables.bootstrap4.min.js"></script>
+<script src="assets/bundles/jquery-ui/jquery-ui.min.js"></script>
+<!-- <script src="assets/js/page/datatables.js"></script> -->
+<!-- <script src="https://maps.googleapis.com/maps/api/js?key=&amp;callback=initMap"></script> -->
+<!-- <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" type="text/javascript"></script> -->
+
+<!-- <script src="assets/bundles/gmaps.js"></script> -->
+<!-- <script src="assets/js/page/gmaps-simple.js"></script> -->
+<script src="assets/bundles/fullcalendar/fullcalendar.min.js"></script>
+<script src="assets/js/page/calendar.js"></script>
+<!-- <script src="assets/js/page/index.js"></script> -->
+<!-- <script src="assets/js/scripts.js"></script> -->
+<!-- <script src="assets/pluginadd/owl.carousel.js"></script> -->
+<script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>	
+<script type="text/javascript" src="assets/pluginadd/moment.min.js"></script>
+<!-- <script type="text/javascript" src="assets/pluginadd/lightpick.js"></script> -->
+<script type="text/javascript" src="assets/pluginadd/buttons.js"></script>
+<script type="text/javascript" src="assets/js/ridesToggle.js"></script>
+
+<!-- <script type="text/javascript" src="assets/pluginadd/lightpick.js"></script> -->
+<!-- <script type="text/javascript" src="assets/pluginadd/demo.js"></script> -->
+<script>
+function togClass() 
+{
+   var element = document.getElementById("toggleClass");
+   element.classList.toggle("chn");
+}
+</script>	
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+	$(document).ready(function () {
+    $(document).on('click', '#addMoreButton', function () {
+    console.log('#addMoreButton clicked');
+			var htmlForm = $(".add-more-mainForm").first().clone();
+
+			$(htmlForm).find(".addRemoveButton").html("<label for=''>&nbsp;</label><br/><a class='btn btn-danger remove'>Remove</a>");
+			$(".add-more-mainForm").last().after(htmlForm);
+
+		});
+
+		$(document).on('click', '.remove', function (e) {
+			e.preventDefault();
+
+			$(this).parents(".add-more-mainForm").remove();
+
+		});
+
+	});
+
+	
+</script>
+
+<script>
+    function capitalizeFirstLetter(input) {
+        // Get the current input value
+        let currentValue = input.value;
+
+        // Capitalize the first letter and convert the rest to lowercase
+        let formattedValue = currentValue.charAt(0).toUpperCase() + currentValue.slice(1).toLowerCase();
+
+        // Set the formatted value back to the input
+        input.value = formattedValue;
+    }
+</script>
+
+<script>
+    function emailsmallerLetter(input) {
+        // Get the current input value
+        let currentValue = input.value;
+
+        // Capitalize the first letter and convert the rest to lowercase
+        let formattedValue = currentValue.charAt(0).toLowerCase() + currentValue.slice(1).toLowerCase();
+
+        // Set the formatted value back to the input
+        input.value = formattedValue;
+    }
+</script>
+
+<script>
+    function onlyfirstcapitalLetter(input) {
+        // Get the current input value
+        let currentValue = input.value;
+
+        // Capitalize the first letter and convert the rest to lowercase
+        let formattedValue = currentValue.charAt(0).toUpperCase() + currentValue.slice(1)
+
+        // Set the formatted value back to the input
+        input.value = formattedValue;
+    }
+</script>
+
+</body><!-- <script src="https://code.highcharts.com/highcharts.js"></script>
+<script src="https://code.highcharts.com/modules/exporting.js"></script>
+<script src="https://code.highcharts.com/modules/export-data.js"></script>
+<script src="https://code.highcharts.com/modules/accessibility.js"></script> --></html>
